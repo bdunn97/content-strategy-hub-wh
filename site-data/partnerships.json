@@ -1,0 +1,21 @@
+{
+  "_readme": "Cards on Partnerships > Charity & Nonprofit Partners and Creator Events. Hand-edited. Add an entry by copying one {...} block (keep the commas between blocks). status: Idea, Outreach or Confirmed. cities = the filter buttons on the charity page; a charity's city must match one of them exactly.",
+  "cities": ["LA", "NYC", "Hudson NY", "Florida", "Austin"],
+  "charities": [
+    {
+      "name": "Organization name (TBD)",
+      "city": "LA",
+      "mission": "TBD: mission summary",
+      "fit": "TBD: why it fits Wilder Home",
+      "status": "Idea",
+      "url": ""
+    }
+  ],
+  "markets": [
+    { "city": "Los Angeles", "charity": "TBD", "creator": "TBD", "venue": "TBD", "status": "Idea" },
+    { "city": "New York City", "charity": "TBD", "creator": "TBD", "venue": "TBD", "status": "Idea" },
+    { "city": "Hudson, NY", "charity": "TBD", "creator": "TBD", "venue": "TBD", "status": "Idea" },
+    { "city": "Florida", "charity": "TBD", "creator": "TBD", "venue": "TBD", "status": "Idea" },
+    { "city": "Austin, TX", "charity": "TBD", "creator": "TBD", "venue": "TBD", "status": "Idea" }
+  ]
+}

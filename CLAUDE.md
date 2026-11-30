@@ -15,9 +15,15 @@ to `main` redeploys the live site.
 Tabs (in nav order; page ids in brackets):
 - Competitor Analysis ▾: Ad Library [`ad-library`], Organic Content [`organic-content`]
 - Creative ▾: Creative Brief [`creative-brief`], Scripts [`scripts`]
-- Creators ▾: Potential [`potential-creators`], Signed [`signed-creators`]
+- Creators ▾: Potential [`potential-creators`], Signed [`signed-creators`], Affiliate Program [`affiliate-program`]
+- Partnerships ▾: Charity & Nonprofit Partners [`charity-partners`], Creator Events [`creator-events`]
 - Content Calendar [`content-calendar`]
-- Strategy [`strategy`]
+- Strategy [`strategy`] (a "Program Pillars" card row above the Markdown content links to the
+  three program pages)
+
+Affiliate Program, Charity Partners and Creator Events copy is written in index.html; unknowns
+stay marked TBD. Charity cards (with city filter) and event-market cards come from
+`site-data/partnerships.json`, which is hand-edited (status: Idea / Outreach / Confirmed).
 
 Ad Library holds the competitor video carousels and is the landing page (first `<main>` in the
 file). Old links `#competitor-ads` and `#strategy-proposal` redirect to `#ad-library` and `#strategy`. Pages without content

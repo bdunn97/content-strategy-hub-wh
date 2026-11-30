@@ -225,6 +225,38 @@
   @media (max-width:900px){.cx-grid{grid-template-columns:minmax(0,1fr)}}
   @media (max-width:767px){.cx-meta{grid-template-columns:1fr}.cx-meta > div{border-left:0;border-top:1px solid var(--line)}.cx-meta > div:first-child{border-top:0}}
 
+  /* Program pages: Affiliate Program, Charity Partners, Creator Events (+ Strategy pillars) */
+  .pg-lead{font-size:16px;line-height:1.6;color:var(--ink);max-width:72ch;margin-top:12px}
+  .pg-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px;margin-top:24px}
+  .pg-card{border:1px solid var(--line);padding:22px 22px 24px;display:flex;flex-direction:column;gap:8px;min-width:0;background:var(--surface)}
+  a.pg-card{transition:border-color .15s var(--ease)}
+  a.pg-card:hover{border-color:var(--ink-strong)}
+  a.pg-card:hover .pg-card-title{color:var(--red)}
+  .pg-card-title{text-transform:uppercase;color:var(--ink-strong);font-size:14px;font-weight:700;letter-spacing:.04em;line-height:1.3;transition:color .15s}
+  .pg-card p{font-size:13.5px;line-height:1.6;color:var(--ink)}
+  .pg-card-more{margin-top:auto;padding-top:6px;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--red)}
+  .pg-label{display:block;text-transform:uppercase;color:var(--red);font-size:10.5px;font-weight:700;letter-spacing:.06em;margin-bottom:2px}
+  .pg-tags{display:flex;flex-wrap:wrap;gap:6px}
+  .pg-tags .ct-stage{margin-top:0}
+  .ct-stage-mid{background:#fdf1dc;color:#8a5a00}
+  .pg-dl{display:flex;flex-direction:column;gap:10px;margin-top:4px}
+  .pg-dl dd{margin:0;font-size:13.5px;line-height:1.5;color:var(--ink)}
+  .pg-link{align-self:flex-start;margin-top:4px;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;text-decoration:underline;text-underline-offset:3px}
+  .pg-link:hover{color:var(--red)}
+  .pg-body{max-width:76ch;margin-top:18px}
+  .pg-body .cx-list{margin-top:0}
+  .pg-note{color:var(--text-2);font-size:13px;margin-top:14px;max-width:76ch}
+  .pg-soon{border:1px dashed var(--line);background:#fafafa}
+  .pg-tbd{color:var(--text-2)}
+  .seg{display:flex;flex-wrap:wrap;gap:0;margin-top:28px;width:max-content;max-width:100%;border:1px solid var(--ink-strong)}
+  .seg button{padding:9px 16px;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:var(--ink-strong);border-right:1px solid var(--ink-strong);transition:background .15s,color .15s}
+  .seg button:last-child{border-right:0}
+  .seg button:hover{background:#f2f2f2}
+  .seg button.is-on{background:var(--ink-strong);color:#fff}
+  .seg button:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+  .pillars{padding-top:0}
+  @media (max-width:767px){.seg{width:auto}.seg button{flex:1 0 auto;border-bottom:1px solid var(--ink-strong);margin-bottom:-1px}}
+
   .empty{color:var(--text-2);padding:40px 0}
 </style>
 </head>
@@ -247,10 +279,18 @@
       </div>
     </div>
     <div class="drop">
-      <button type="button" class="tab" aria-expanded="false" aria-haspopup="true" aria-controls="menu-creators" data-pages="potential-creators signed-creators">Creators <svg class="tab-chev" width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+      <button type="button" class="tab" aria-expanded="false" aria-haspopup="true" aria-controls="menu-creators" data-pages="potential-creators signed-creators affiliate-program">Creators <svg class="tab-chev" width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
       <div class="menu" id="menu-creators" hidden>
         <a href="#potential-creators" data-tab="potential-creators">Potential</a>
         <a href="#signed-creators" data-tab="signed-creators">Signed</a>
+        <a href="#affiliate-program" data-tab="affiliate-program">Affiliate Program</a>
+      </div>
+    </div>
+    <div class="drop">
+      <button type="button" class="tab" aria-expanded="false" aria-haspopup="true" aria-controls="menu-partnerships" data-pages="charity-partners creator-events">Partnerships <svg class="tab-chev" width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg></button>
+      <div class="menu" id="menu-partnerships" hidden>
+        <a href="#charity-partners" data-tab="charity-partners">Charity &amp; Nonprofit Partners</a>
+        <a href="#creator-events" data-tab="creator-events">Creator Events</a>
       </div>
     </div>
     <a href="#content-calendar" class="tab" data-tab="content-calendar">Content Calendar</a>
@@ -290,9 +330,139 @@
 
 <main class="page" id="strategy" hidden>
   <div class="page-head"><div><span class="eyebrow" id="st-eyebrow">Strategy</span><h1 class="h1" id="st-title">Strategy</h1><p class="page-sub" id="st-sub"></p></div></div>
+  <section class="section" id="program-pillars">
+    <h2 class="section-title">Program Pillars</h2>
+    <p class="section-note">Three programs that sit alongside the creator content plan. All details are TBD.</p>
+    <div class="pg-cards">
+      <a class="pg-card" href="#affiliate-program"><span class="pg-label">Creators</span><h3 class="pg-card-title">Affiliate Program</h3><p>Commission tiers and flat-fee milestones for 3-5 creators.</p><span class="pg-card-more">View program →</span></a>
+      <a class="pg-card" href="#charity-partners"><span class="pg-label">Partnerships</span><h3 class="pg-card-title">Charity Partners</h3><p>Nonprofits aligned with the brand in our target markets.</p><span class="pg-card-more">View partners →</span></a>
+      <a class="pg-card" href="#creator-events"><span class="pg-label">Partnerships</span><h3 class="pg-card-title">Creator Events</h3><p>Creator-hosted events with local charities in five markets.</p><span class="pg-card-more">View events →</span></a>
+    </div>
+  </section>
   <div id="st-body">
     <div class="placeholder"><p class="placeholder-title">Loading strategy…</p><p class="placeholder-note">From strategy-content.md.</p></div>
   </div>
+</main>
+
+<main class="page" id="affiliate-program" hidden>
+  <div class="page-head"><div><span class="eyebrow">Creators</span><h1 class="h1">Affiliate Program</h1><p class="pg-lead">A small, high-touch creator affiliate program to reward creators for driving sales and to give them a reason to keep posting.</p></div></div>
+
+  <section class="section">
+    <h2 class="section-title">Program at a glance</h2>
+    <div class="pg-cards">
+      <div class="pg-card"><h3 class="pg-card-title">Who</h3><p>3-5 micro creators, selected from <a class="ct-handle" href="#potential-creators">Potential Creators</a>.</p></div>
+      <div class="pg-card"><h3 class="pg-card-title">Commission</h3><p>10-15% per sale, tracked by unique link or code.</p></div>
+      <div class="pg-card"><h3 class="pg-card-title">Why it's structured this way</h3><p>Furniture is higher-ticket and converts less often, so flat-fee milestones keep creators motivated between sales.</p></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2 class="section-title">Incentive structure</h2>
+    <div class="md-table-wrap"><table class="md-table">
+      <thead><tr><th>Tier</th><th>Trigger</th><th>Commission</th><th>Flat-fee bonus</th></tr></thead>
+      <tbody>
+        <tr><td>Starter</td><td>Program entry</td><td>10%</td><td>n/a</td></tr>
+        <tr><td>Growth</td><td>TBD sales threshold</td><td>12.5% (TBD)</td><td>TBD</td></tr>
+        <tr><td>Top</td><td>TBD sales threshold</td><td>15%</td><td>TBD</td></tr>
+      </tbody>
+    </table></div>
+    <p class="pg-note">Tier thresholds and flat-fee amounts are TBD pending budget review. Tiers and flat fees can be combined or used separately.</p>
+  </section>
+
+  <section class="section">
+    <h2 class="section-title">How it works</h2>
+    <div class="pg-body"><ol class="cx-script">
+      <li><span><strong>Join:</strong> creator accepts terms and receives a unique link and code.</span></li>
+      <li><span><strong>Create:</strong> creator posts content using the brand guidance below.</span></li>
+      <li><span><strong>Track:</strong> sales are attributed by link or code.</span></li>
+      <li><span><strong>Earn:</strong> commission paid on a set cadence (TBD); flat fees paid when thresholds are hit.</span></li>
+    </ol></div>
+  </section>
+
+  <section class="section">
+    <h2 class="section-title">Creator expectations</h2>
+    <div class="pg-body"><ul class="cx-list">
+      <li>Posting cadence: TBD</li>
+      <li>FTC-compliant disclosure on every post (#ad / paid partnership label)</li>
+      <li>Brand guidelines and content inspiration (see <a class="ct-handle" href="#strategy">Strategy</a> and <a class="ct-handle" href="#scripts">Creative</a>)</li>
+    </ul></div>
+  </section>
+
+  <section class="section">
+    <h2 class="section-title">Affiliate dashboard</h2>
+    <div class="pg-cards">
+      <div class="pg-card pg-soon"><div class="pg-tags"><span class="ct-stage ct-stage-wait">Planned</span></div><p>A creator-facing dashboard showing each creator's clicks, sales, earnings, and tier progress, alongside brand info and content inspiration.</p></div>
+    </div>
+  </section>
+</main>
+
+<main class="page" id="charity-partners" hidden>
+  <div class="page-head"><div><span class="eyebrow">Partnerships</span><h1 class="h1">Charity &amp; Nonprofit Partners</h1><p class="pg-lead">Local and national organizations that fit Wilder Home's story and the markets where creators will host events.</p></div></div>
+
+  <section class="section">
+    <h2 class="section-title">Partnership approach</h2>
+    <p class="pg-body pg-tbd">TBD: short statement of why giving back is part of the Wilder Home brand and what a partnership looks like (event beneficiary, donation tied to sales, in-kind product donation).</p>
+  </section>
+
+  <section class="section">
+    <h2 class="section-title">Selection criteria</h2>
+    <div class="pg-body"><ul class="cx-list">
+      <li>Mission connects to home, family, shelter, or community</li>
+      <li>Active presence in one of our target markets</li>
+      <li>Willing to co-promote and co-host an event</li>
+      <li>Reputable (verified nonprofit status, transparent financials)</li>
+    </ul></div>
+  </section>
+
+  <section class="section">
+    <h2 class="section-title">Organizations</h2>
+    <p class="section-note" id="ch-summary"></p>
+    <div class="seg" id="ch-filters" role="group" aria-label="Filter by city"></div>
+    <div class="pg-cards" id="charity-grid">
+      <div class="placeholder"><p class="placeholder-title">Loading organizations…</p><p class="placeholder-note">From site-data/partnerships.json.</p></div>
+    </div>
+  </section>
+</main>
+
+<main class="page" id="creator-events" hidden>
+  <div class="page-head"><div><span class="eyebrow">Partnerships</span><h1 class="h1">Creator-Hosted Charity Events</h1><p class="pg-lead">Proposal: creators partner with a local charity in their market to host an event featuring Wilder Home, generating content, community goodwill, and a cause tie-in.</p></div></div>
+
+  <section class="section">
+    <h2 class="section-title">Concept</h2>
+    <div class="pg-cards">
+      <div class="pg-card"><h3 class="pg-card-title">Creator</h3><p>Hosts and promotes the event to their audience.</p></div>
+      <div class="pg-card"><h3 class="pg-card-title">Local charity</h3><p>Beneficiary and co-host; brings community and credibility.</p></div>
+      <div class="pg-card"><h3 class="pg-card-title">Wilder Home</h3><p>Provides product, styling, and support (scope TBD).</p></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2 class="section-title">Target markets</h2>
+    <p class="section-note" id="mk-summary"></p>
+    <div class="pg-cards" id="market-grid">
+      <div class="placeholder"><p class="placeholder-title">Loading markets…</p><p class="placeholder-note">From site-data/partnerships.json.</p></div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2 class="section-title">Event format ideas</h2>
+    <div class="pg-body"><ul class="cx-list">
+      <li class="pg-tbd">TBD: e.g. styled gathering, room refresh/giveback, auction or raffle for a donation</li>
+    </ul></div>
+  </section>
+
+  <section class="section">
+    <h2 class="section-title">What each party provides</h2>
+    <div class="md-table-wrap"><table class="md-table">
+      <thead><tr><th>Wilder Home</th><th>Creator</th><th>Charity</th></tr></thead>
+      <tbody><tr><td>TBD</td><td>TBD</td><td>TBD</td></tr></tbody>
+    </table></div>
+  </section>
+
+  <section class="section">
+    <h2 class="section-title">Budget and timeline</h2>
+    <p class="pg-body pg-tbd">TBD</p>
+  </section>
 </main>
 
 <main class="page" id="content-calendar" hidden>
@@ -712,6 +882,70 @@
     .then(renderConcepts)
     .catch(() => {
       document.getElementById('cx-body').innerHTML = '<div class="placeholder"><p class="placeholder-title">Ad concepts couldn’t load</p><p class="placeholder-note">Open the site through localhost:4324, not by double-clicking the file.</p></div>';
+    });
+
+  // ---- Partnerships: charity partners + event markets (site-data/partnerships.json; edit the file and refresh) ----
+  const statusTag = s => {
+    const v = String(s || 'Idea').trim();
+    const tone = /confirm/i.test(v) ? 'yes' : /outreach|contact|progress/i.test(v) ? 'mid' : 'wait';
+    return `<span class="ct-stage ct-stage-${tone}">${esc(v)}</span>`;
+  };
+  const orTBD = s => (s && String(s).trim()) ? esc(String(s).trim()) : 'TBD';
+  const tally = list => {
+    const by = {};
+    list.forEach(x => { const s = (x.status || 'Idea').trim(); by[s] = (by[s] || 0) + 1; });
+    return Object.entries(by).map(([s, n]) => `${n} ${s.toLowerCase()}`).join(' · ');
+  };
+  function renderPartnerships(json) {
+    const charities = json.charities || [], markets = json.markets || [];
+    const cities = json.cities || [...new Set(charities.map(c => c.city).filter(Boolean))];
+
+    // Charity grid with a city filter
+    const grid = document.getElementById('charity-grid'), filters = document.getElementById('ch-filters');
+    filters.innerHTML = ['All', ...cities].map((c, i) =>
+      `<button type="button" data-city="${i ? esc(c) : 'all'}" class="${i ? '' : 'is-on'}" aria-pressed="${!i}">${esc(c)}</button>`).join('');
+    const cityLabel = c => c === 'all' ? 'any market' : c;
+    function drawCharities(city) {
+      const list = city === 'all' ? charities : charities.filter(c => c.city === city);
+      document.getElementById('ch-summary').textContent =
+        `${list.length} organization${list.length === 1 ? '' : 's'}${list.length ? ` · ${tally(list)}` : ''}`;
+      grid.innerHTML = list.length ? list.map(c => `<article class="pg-card">
+          <div class="pg-tags">${c.city ? `<span class="ct-chip">${esc(c.city)}</span>` : ''}${statusTag(c.status)}</div>
+          <h3 class="pg-card-title">${orTBD(c.name)}</h3>
+          <p>${orTBD(c.mission)}</p>
+          <div><span class="pg-label">Why it fits</span><p>${orTBD(c.fit)}</p></div>
+          ${/^https?:\/\//i.test(c.url || '') ? `<a class="pg-link" href="${esc(c.url)}" target="_blank" rel="noopener">Website ↗</a>` : ''}
+        </article>`).join('')
+        : `<div class="placeholder" style="grid-column:1/-1"><p class="placeholder-title">No organizations in ${esc(cityLabel(city))} yet</p><p class="placeholder-note">Add entries to site-data/partnerships.json.</p></div>`;
+    }
+    filters.addEventListener('click', e => {
+      const b = e.target.closest('button');
+      if (!b) return;
+      filters.querySelectorAll('button').forEach(x => { x.classList.toggle('is-on', x === b); x.setAttribute('aria-pressed', String(x === b)); });
+      drawCharities(b.dataset.city);
+    });
+    drawCharities('all');
+
+    // Event markets
+    document.getElementById('mk-summary').textContent =
+      `${markets.length} market${markets.length === 1 ? '' : 's'}${markets.length ? ` · ${tally(markets)}` : ''}`;
+    document.getElementById('market-grid').innerHTML = markets.map(m => `<article class="pg-card">
+        <div class="pg-tags">${statusTag(m.status)}</div>
+        <h3 class="pg-card-title">${orTBD(m.city)}</h3>
+        <dl class="pg-dl">
+          <div><dt class="pg-label">Charity</dt><dd>${orTBD(m.charity)}</dd></div>
+          <div><dt class="pg-label">Creator</dt><dd>${orTBD(m.creator)}</dd></div>
+          <div><dt class="pg-label">Venue idea</dt><dd>${orTBD(m.venue)}</dd></div>
+        </dl>
+      </article>`).join('') || '<div class="placeholder" style="grid-column:1/-1"><p class="placeholder-title">No markets yet</p></div>';
+  }
+  fetch('site-data/partnerships.json', { cache: 'no-cache' })
+    .then(r => r.ok ? r.json() : Promise.reject(r.status))
+    .then(renderPartnerships)
+    .catch(() => {
+      const msg = '<div class="placeholder" style="grid-column:1/-1"><p class="placeholder-title">Couldn’t load partnerships</p><p class="placeholder-note">Open the site through its web address (Netlify, GitHub Pages or localhost:4324), not by double-clicking the file.</p></div>';
+      document.getElementById('charity-grid').innerHTML = msg;
+      document.getElementById('market-grid').innerHTML = msg;
     });
 
   // ---- Hover preview (muted) ----
