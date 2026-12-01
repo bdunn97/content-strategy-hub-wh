@@ -1,5 +1,5 @@
 {
-  "_readme": "Cards on Partnerships > Charity & Nonprofit Partners and Creator Events. Hand-edited. Add an entry by copying one {...} block (keep the commas between blocks). status: Idea, Outreach or Confirmed. cities = the filter buttons on the charity page; a charity's city must match one of them exactly. instagramHandle without the @; set instagramUrl to null to show 'Instagram: to confirm'.",
+  "_readme": "Cards on Partnerships > Charity & Nonprofit Partners and Creator Events. Hand-edited. Add an entry by copying one {...} block (keep the commas between blocks). status: Idea, Outreach or Confirmed. cities = the filter buttons on the charity page; a charity's city must match one of them exactly. instagramHandle without the @; set instagramUrl to null to show 'Instagram: to confirm'. \"topChoice\": true shows a red 'Top choice' badge.",
   "cities": ["National", "LA", "NYC", "Hudson NY", "Florida", "Austin", "Vermont"],
   "charities": [
     {
@@ -90,7 +90,8 @@
       "status": "Idea",
       "url": "https://pasadenahumane.org",
       "instagramHandle": "pasadenahumane",
-      "instagramUrl": "https://instagram.com/pasadenahumane"
+      "instagramUrl": "https://instagram.com/pasadenahumane",
+      "topChoice": true
     },
     {
       "name": "Animal Haven",
@@ -100,7 +101,8 @@
       "status": "Idea",
       "url": "https://animalhaven.org",
       "instagramHandle": "animalhaven",
-      "instagramUrl": "https://instagram.com/animalhaven"
+      "instagramUrl": "https://instagram.com/animalhaven",
+      "topChoice": true
     },
     {
       "name": "Bideawee",
@@ -153,6 +155,16 @@
       "instagramUrl": "https://instagram.com/petalliancego"
     },
     {
+      "name": "Miami-Dade Animal Services",
+      "city": "Florida",
+      "mission": "County animal shelter and adoption agency serving Miami-Dade (Doral, FL); cares for about 15,000 dogs and cats a year",
+      "fit": "Where Alix Earle adopted her dog, a built-in creator story for a Miami event. Runs off-site adoption events, satellite adoption centers and a mobile vet clinic, and has a large Instagram following (~111K).",
+      "status": "Idea",
+      "url": "https://www.miamidade.gov/animals",
+      "instagramHandle": "adoptmiamipets",
+      "instagramUrl": "https://instagram.com/adoptmiamipets"
+    },
+    {
       "name": "Austin Pets Alive!",
       "city": "Austin",
       "mission": "No-kill shelter, adoption, large foster network",
@@ -160,7 +172,8 @@
       "status": "Idea",
       "url": "https://www.austinpetsalive.org",
       "instagramHandle": "austinpetsalive",
-      "instagramUrl": "https://instagram.com/austinpetsalive"
+      "instagramUrl": "https://instagram.com/austinpetsalive",
+      "topChoice": true
     },
     {
       "name": "Emancipet",
@@ -180,7 +193,8 @@
       "status": "Idea",
       "url": "https://goldendogfarm.com/",
       "instagramHandle": "goldendogfarmvt",
-      "instagramUrl": "https://instagram.com/goldendogfarmvt"
+      "instagramUrl": "https://instagram.com/goldendogfarmvt",
+      "topChoice": true
     }
   ],
   "markets": [

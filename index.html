@@ -239,6 +239,7 @@
   .pg-tags{display:flex;flex-wrap:wrap;gap:6px}
   .pg-tags .ct-stage{margin-top:0}
   .ct-stage-mid{background:#fdf1dc;color:#8a5a00}
+  .ct-stage-top{background:var(--red);color:#fff}
   .pg-dl{display:flex;flex-direction:column;gap:10px;margin-top:4px}
   .pg-dl dd{margin:0;font-size:13.5px;line-height:1.5;color:var(--ink)}
   .pg-link{align-self:flex-start;margin-top:4px;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;text-decoration:underline;text-underline-offset:3px}
@@ -913,7 +914,7 @@
       document.getElementById('ch-summary').textContent =
         `${list.length} organization${list.length === 1 ? '' : 's'}${list.length ? ` · ${tally(list)}` : ''}`;
       grid.innerHTML = list.length ? list.map(c => `<article class="pg-card">
-          <div class="pg-tags">${c.city ? `<span class="ct-chip">${esc(c.city)}</span>` : ''}${statusTag(c.status)}</div>
+          <div class="pg-tags">${c.topChoice ? '<span class="ct-stage ct-stage-top">★ Top choice</span>' : ''}${c.city ? `<span class="ct-chip">${esc(c.city)}</span>` : ''}${statusTag(c.status)}</div>
           <h3 class="pg-card-title">${orTBD(c.name)}</h3>
           <p>${orTBD(c.mission)}</p>
           <div><span class="pg-label">Why it fits</span><p>${orTBD(c.fit)}</p></div>
