@@ -243,6 +243,9 @@
   .pg-dl dd{margin:0;font-size:13.5px;line-height:1.5;color:var(--ink)}
   .pg-link{align-self:flex-start;margin-top:4px;font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.04em;text-decoration:underline;text-underline-offset:3px}
   .pg-link:hover{color:var(--red)}
+  .pg-links{display:flex;flex-wrap:wrap;gap:4px 16px;align-items:baseline;margin-top:auto}
+  .pg-links .pg-link-ig{text-transform:none;letter-spacing:0}
+  .pg-link-muted{margin-top:4px;font-size:12px;color:var(--muted,#777)}
   .pg-body{max-width:76ch;margin-top:18px}
   .pg-body .cx-list{margin-top:0}
   .pg-note{color:var(--text-2);font-size:13px;margin-top:14px;max-width:76ch}
@@ -914,7 +917,12 @@
           <h3 class="pg-card-title">${orTBD(c.name)}</h3>
           <p>${orTBD(c.mission)}</p>
           <div><span class="pg-label">Why it fits</span><p>${orTBD(c.fit)}</p></div>
-          ${/^https?:\/\//i.test(c.url || '') ? `<a class="pg-link" href="${esc(c.url)}" target="_blank" rel="noopener">Website ↗</a>` : ''}
+          <div class="pg-links">
+            ${/^https?:\/\//i.test(c.url || '') ? `<a class="pg-link" href="${esc(c.url)}" target="_blank" rel="noopener noreferrer">Website ↗</a>` : ''}
+            ${/^https?:\/\//i.test(c.instagramUrl || '') && c.instagramHandle
+              ? `<a class="pg-link pg-link-ig" href="${esc(c.instagramUrl)}" target="_blank" rel="noopener noreferrer">@${esc(String(c.instagramHandle).replace(/^@/, ''))} ↗</a>`
+              : `<span class="pg-link-muted">Instagram: to confirm</span>`}
+          </div>
         </article>`).join('')
         : `<div class="placeholder" style="grid-column:1/-1"><p class="placeholder-title">No organizations in ${esc(cityLabel(city))} yet</p><p class="placeholder-note">Add entries to site-data/partnerships.json.</p></div>`;
     }

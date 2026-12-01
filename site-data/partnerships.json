@@ -1,14 +1,186 @@
 {
-  "_readme": "Cards on Partnerships > Charity & Nonprofit Partners and Creator Events. Hand-edited. Add an entry by copying one {...} block (keep the commas between blocks). status: Idea, Outreach or Confirmed. cities = the filter buttons on the charity page; a charity's city must match one of them exactly.",
-  "cities": ["LA", "NYC", "Hudson NY", "Florida", "Austin"],
+  "_readme": "Cards on Partnerships > Charity & Nonprofit Partners and Creator Events. Hand-edited. Add an entry by copying one {...} block (keep the commas between blocks). status: Idea, Outreach or Confirmed. cities = the filter buttons on the charity page; a charity's city must match one of them exactly. instagramHandle without the @; set instagramUrl to null to show 'Instagram: to confirm'.",
+  "cities": ["National", "LA", "NYC", "Hudson NY", "Florida", "Austin", "Vermont"],
   "charities": [
     {
-      "name": "Organization name (TBD)",
-      "city": "LA",
-      "mission": "TBD: mission summary",
-      "fit": "TBD: why it fits Wilder Home",
+      "name": "Petco Love",
+      "city": "National",
+      "mission": "Adoption funding and events; lost-pet reunification",
+      "fit": "Funds adoption events and partners with 4,000+ animal welfare organizations, so it can connect Wilder Home to local shelters in every event city.",
       "status": "Idea",
-      "url": ""
+      "url": "https://petcolove.org",
+      "instagramHandle": "petcolove",
+      "instagramUrl": "https://instagram.com/petcolove"
+    },
+    {
+      "name": "ASPCA",
+      "city": "National",
+      "mission": "Adoption centers, vet care, anti-cruelty",
+      "fit": "Runs adoption programs in NYC, Los Angeles and Miami, three of the five event markets.",
+      "status": "Idea",
+      "url": "https://www.aspca.org",
+      "instagramHandle": "aspca",
+      "instagramUrl": "https://instagram.com/aspca"
+    },
+    {
+      "name": "Best Friends Animal Society",
+      "city": "National",
+      "mission": "No-kill network, adoption, spay/neuter",
+      "fit": "Large national shelter network with a pet adoption and spay/neuter center in Los Angeles; many local shelters on this list are Best Friends partners.",
+      "status": "Idea",
+      "url": "https://bestfriends.org",
+      "instagramHandle": "bestfriendsanimalsociety",
+      "instagramUrl": "https://instagram.com/bestfriendsanimalsociety"
+    },
+    {
+      "name": "Humane World for Animals (formerly Humane Society of the United States)",
+      "city": "National",
+      "mission": "Advocacy, rescue, veterinary access",
+      "fit": "Major national name with pet-focused programs, including access to veterinary care and keeping pets with their families.",
+      "status": "Idea",
+      "url": "https://humaneworld.org",
+      "instagramHandle": "humaneworldforanimals",
+      "instagramUrl": "https://instagram.com/humaneworldforanimals"
+    },
+    {
+      "name": "BISSELL Pet Foundation",
+      "city": "National",
+      "mission": "Adoption events, spay/neuter, microchipping",
+      "fit": "Runs Empty the Shelters, the nation's largest funded adoption event, which suits a creator-hosted event model.",
+      "status": "Idea",
+      "url": "https://www.bissell.com/en-us/pets/bissell-pet-foundation/",
+      "instagramHandle": "bissellpets",
+      "instagramUrl": "https://instagram.com/bissellpets"
+    },
+    {
+      "name": "Banfield Foundation",
+      "city": "National",
+      "mission": "Veterinary and preventive care access",
+      "fit": "Covers the vet side of the cause: grants that make preventive care possible for pets that need it most.",
+      "status": "Idea",
+      "url": "https://www.banfieldfoundation.org",
+      "instagramHandle": "banfieldfoundation",
+      "instagramUrl": "https://instagram.com/banfieldfoundation"
+    },
+    {
+      "name": "Greater Good Charities",
+      "city": "National",
+      "mission": "Pet supplies, shelter renovation, medical funding",
+      "fit": "Distributes donated supplies and renovates shelter spaces, a natural fit for product or bedding donations.",
+      "status": "Idea",
+      "url": "https://greatergood.org",
+      "instagramHandle": "greatergoodcharities",
+      "instagramUrl": "https://instagram.com/greatergoodcharities"
+    },
+    {
+      "name": "Michelson Found Animals",
+      "city": "LA",
+      "mission": "Adoption, microchipping, spay/neuter, pet-inclusive housing",
+      "fit": "LA-based, and its Pet-Inclusive Housing Initiative ties directly to a home brand.",
+      "status": "Idea",
+      "url": "https://www.foundanimals.org",
+      "instagramHandle": "foundanimals",
+      "instagramUrl": "https://instagram.com/foundanimals"
+    },
+    {
+      "name": "Pasadena Humane",
+      "city": "LA",
+      "mission": "Shelter, adoption, affordable vet care",
+      "fit": "Well-established LA-area shelter that runs adoption promotions and community events; also a Best Friends partner.",
+      "status": "Idea",
+      "url": "https://pasadenahumane.org",
+      "instagramHandle": "pasadenahumane",
+      "instagramUrl": "https://instagram.com/pasadenahumane"
+    },
+    {
+      "name": "Animal Haven",
+      "city": "NYC",
+      "mission": "Shelter and adoption in Manhattan",
+      "fit": "Runs adoption events, group walks and corporate volunteer days, and has previously partnered with creators.",
+      "status": "Idea",
+      "url": "https://animalhaven.org",
+      "instagramHandle": "animalhaven",
+      "instagramUrl": "https://instagram.com/animalhaven"
+    },
+    {
+      "name": "Bideawee",
+      "city": "NYC",
+      "mission": "Shelter, adoption, pet loss support",
+      "fit": "NYC shelter with adoption and community programs; good fit for a New York event.",
+      "status": "Idea",
+      "url": "https://www.bideawee.org",
+      "instagramHandle": "bideawee",
+      "instagramUrl": "https://instagram.com/bideawee"
+    },
+    {
+      "name": "North Shore Animal League America",
+      "city": "NYC",
+      "mission": "No-kill rescue and adoption (Long Island)",
+      "fit": "Describes itself as the world's largest no-kill rescue and adoption organization, with a large audience and national programs.",
+      "status": "Idea",
+      "url": "https://www.animalleague.org",
+      "instagramHandle": "animalleague",
+      "instagramUrl": "https://instagram.com/animalleague"
+    },
+    {
+      "name": "Columbia-Greene Humane Society/SPCA",
+      "city": "Hudson NY",
+      "mission": "Local shelter and adoption (Hudson, NY)",
+      "fit": "The local shelter serving Columbia and Greene Counties; a small-town partner for a Hudson event.",
+      "status": "Idea",
+      "url": "https://cghs.org",
+      "instagramHandle": null,
+      "instagramUrl": null
+    },
+    {
+      "name": "Humane Society of Greater Miami",
+      "city": "Florida",
+      "mission": "Adoption-guarantee shelter, low-cost spay/neuter and vet clinic",
+      "fit": "Says it partners with organizations on third-party events, and covers both adoption and vet services.",
+      "status": "Idea",
+      "url": "https://www.humanesocietymiami.org",
+      "instagramHandle": "humanesocietymiami",
+      "instagramUrl": "https://instagram.com/humanesocietymiami"
+    },
+    {
+      "name": "Pet Alliance of Greater Orlando",
+      "city": "Florida",
+      "mission": "Shelter, adoption, low-cost vet clinics",
+      "fit": "Central Florida's oldest and largest shelter, with an existing vendor-market style event (Pup Crawl & Bark Mart) and a pet-friendly apartment registry.",
+      "status": "Idea",
+      "url": "https://petallianceorlando.org",
+      "instagramHandle": "petalliancego",
+      "instagramUrl": "https://instagram.com/petalliancego"
+    },
+    {
+      "name": "Austin Pets Alive!",
+      "city": "Austin",
+      "mission": "No-kill shelter, adoption, large foster network",
+      "fit": "Major Austin no-kill leader with an engaged social following; strong fit for a creator-hosted event.",
+      "status": "Idea",
+      "url": "https://www.austinpetsalive.org",
+      "instagramHandle": "austinpetsalive",
+      "instagramUrl": "https://instagram.com/austinpetsalive"
+    },
+    {
+      "name": "Emancipet",
+      "city": "Austin",
+      "mission": "Low-cost veterinary care and spay/neuter",
+      "fit": "Austin-founded nonprofit that covers the vet-access side of the cause.",
+      "status": "Idea",
+      "url": "https://www.emancipet.org",
+      "instagramHandle": "emancipet",
+      "instagramUrl": "https://instagram.com/emancipet"
+    },
+    {
+      "name": "Golden Dog Farm",
+      "city": "Vermont",
+      "mission": "Family-owned organic farm near Smugglers' Notch (maple syrup, honey) with Golden Retriever playdate experiences. A business (LLC), not a nonprofit.",
+      "fit": "Dog-centered experiences (Golden Retriever Experience, Wines and Wags, Pancake Pup-ups, private events) and existing co-branded partnerships with Vermont brands make it a natural venue or co-host for a creator event.",
+      "status": "Idea",
+      "url": "https://goldendogfarm.com/",
+      "instagramHandle": "goldendogfarmvt",
+      "instagramUrl": "https://instagram.com/goldendogfarmvt"
     }
   ],
   "markets": [
