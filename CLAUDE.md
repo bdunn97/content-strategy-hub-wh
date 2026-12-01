@@ -50,6 +50,11 @@ strategy-content.md   The Strategy tab's content. The page fetches and renders t
                       (headings, lists, tables, bold/italic). The "# Title" line becomes the page
                       heading (text before ": " is the eyebrow); a first all-italic line becomes the
                       subtitle; each "## Section" gets a sidebar link. Edit the file and refresh.
+creator-charity-events-plan.md
+                      The Creator Events page's content, rendered the same way as strategy-content.md
+                      ("# Title: Subtitle", a short first line such as a date joins the subtitle,
+                      "- [ ]" lists show as checkboxes). The Target markets cards from
+                      partnerships.json are added after it.
 Wilder Home Ad Concepts.docx
                       Source for Creative > Scripts. The user edits it in Word.
 sync-docs.ps1         Reads the .docx (temp copy) and writes site-data/ad-concepts.json

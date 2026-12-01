@@ -186,6 +186,10 @@
   .md-table th{text-align:left;text-transform:uppercase;font-size:11px;font-weight:700;letter-spacing:.05em;color:var(--text-2);background:#fafafa;padding:12px 14px;border-bottom:1px solid var(--line)}
   .md-table td{padding:12px 14px;border-bottom:1px solid #f0f0f0;vertical-align:top;color:var(--ink)}
   .md-table tbody tr:last-child td{border-bottom:none}
+  .md ul.md-tasks{list-style:none;padding-left:0}
+  .md-tasks li{display:flex;gap:10px;align-items:baseline}
+  .md-check{flex:none;width:12px;height:12px;border:1.5px solid var(--text-2);position:relative;top:1px}
+  .md-check.is-done{background:var(--red);border-color:var(--red)}
   .md-table td:first-child{color:var(--ink-strong);font-weight:600;white-space:nowrap}
   @media (max-width:1100px){.md-layout{grid-template-columns:minmax(0,1fr);gap:0}.md-toc{display:none}}
 
@@ -430,43 +434,18 @@
 </main>
 
 <main class="page" id="creator-events" hidden>
-  <div class="page-head"><div><span class="eyebrow">Partnerships</span><h1 class="h1">Creator-Hosted Charity Events</h1><p class="pg-lead">Proposal: creators partner with a local charity in their market to host an event featuring Wilder Home, generating content, community goodwill, and a cause tie-in.</p></div></div>
-
-  <section class="section">
-    <h2 class="section-title">Concept</h2>
-    <div class="pg-cards">
-      <div class="pg-card"><h3 class="pg-card-title">Creator</h3><p>Hosts and promotes the event to their audience.</p></div>
-      <div class="pg-card"><h3 class="pg-card-title">Local charity</h3><p>Beneficiary and co-host; brings community and credibility.</p></div>
-      <div class="pg-card"><h3 class="pg-card-title">Wilder Home</h3><p>Provides product, styling, and support (scope TBD).</p></div>
-    </div>
-  </section>
-
-  <section class="section">
+  <div class="page-head"><div><span class="eyebrow">Partnerships</span><h1 class="h1" id="ev-title">Creator-Hosted Charity Events</h1><p class="pg-lead" id="ev-sub"></p></div></div>
+  <!-- Body is rendered from creator-charity-events-plan.md (edit the file and refresh) -->
+  <div id="ev-body">
+    <div class="placeholder"><p class="placeholder-title">Loading event plan…</p><p class="placeholder-note">From creator-charity-events-plan.md.</p></div>
+  </div>
+  <!-- Moved to the end of the rendered plan by script -->
+  <section class="section md-sec" id="ev-markets">
     <h2 class="section-title">Target markets</h2>
     <p class="section-note" id="mk-summary"></p>
     <div class="pg-cards" id="market-grid">
       <div class="placeholder"><p class="placeholder-title">Loading markets…</p><p class="placeholder-note">From site-data/partnerships.json.</p></div>
     </div>
-  </section>
-
-  <section class="section">
-    <h2 class="section-title">Event format ideas</h2>
-    <div class="pg-body"><ul class="cx-list">
-      <li class="pg-tbd">TBD: e.g. styled gathering, room refresh/giveback, auction or raffle for a donation</li>
-    </ul></div>
-  </section>
-
-  <section class="section">
-    <h2 class="section-title">What each party provides</h2>
-    <div class="md-table-wrap"><table class="md-table">
-      <thead><tr><th>Wilder Home</th><th>Creator</th><th>Charity</th></tr></thead>
-      <tbody><tr><td>TBD</td><td>TBD</td><td>TBD</td></tr></tbody>
-    </table></div>
-  </section>
-
-  <section class="section">
-    <h2 class="section-title">Budget and timeline</h2>
-    <p class="pg-body pg-tbd">TBD</p>
   </section>
 </main>
 
@@ -754,7 +733,12 @@
   }
   function blockHTML(b) {
     if (b.t === 'h') return `<h${Math.min(b.level, 4)}>${mdInline(b.text)}</h${Math.min(b.level, 4)}>`;
-    if (b.t === 'ul' || b.t === 'ol') return `<${b.t}>${b.items.map(it => `<li>${mdInline(it)}</li>`).join('')}</${b.t}>`;
+    if (b.t === 'ul' || b.t === 'ol') {
+      const isTask = b.items.every(it => /^\[[ xX]\]\s/.test(it)); // "- [ ] item" checklists
+      return `<${b.t}${isTask ? ' class="md-tasks"' : ''}>${b.items.map(it => isTask
+        ? `<li><span class="md-check${/^\[[xX]\]/.test(it) ? ' is-done' : ''}" aria-hidden="true"></span>${mdInline(it.replace(/^\[[ xX]\]\s+/, ''))}</li>`
+        : `<li>${mdInline(it)}</li>`).join('')}</${b.t}>`;
+    }
     if (b.t === 'table') return `<div class="md-table-wrap"><table class="md-table">
       <thead><tr>${b.head.map(c => `<th>${mdInline(c)}</th>`).join('')}</tr></thead>
       <tbody>${b.rows.map(r => `<tr>${b.head.map((_, j) => `<td>${mdInline(r[j] || '')}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
@@ -802,6 +786,44 @@
     }, { rootMargin: '-100px 0px -70% 0px' });
     toc.forEach(([id]) => io.observe(document.getElementById(id)));
   }
+  // ---- Creator Events (creator-charity-events-plan.md; edit the file and refresh) ----
+  // "# Title: Subtitle" -> page title; a short first line (e.g. a date) joins the subtitle;
+  // each "## Section" gets a sidebar link. The Target markets cards are added at the end.
+  function renderEvents(md) {
+    let title = '', sub = [], html = '', open = false;
+    const toc = [];
+    mdBlocks(md).forEach(b => {
+      if (b.t === 'h' && b.level === 1 && !title) { title = b.text; return; }
+      if (b.t === 'p' && !open && b.text.length < 80) { sub.push(b.text.replace(/^\*(.*)\*$/, '$1')); return; }
+      if (b.t === 'h' && b.level === 2) {
+        if (open) html += '</section>';
+        const id = 'ev-' + slug(b.text.replace(/\*/g, ''));
+        toc.push([id, b.text.replace(/\*/g, '')]);
+        html += `<section class="section md-sec" id="${id}"><h2 class="section-title">${mdInline(b.text)}</h2>`;
+        open = true; return;
+      }
+      if (!open) { html += '<section class="section md-sec">'; open = true; }
+      html += blockHTML(b);
+    });
+    if (open) html += '</section>';
+    if (title) {
+      const k = title.indexOf(': ');
+      document.getElementById('ev-title').textContent = k > 0 ? title.slice(0, k) : title;
+      if (k > 0) sub.unshift(title.slice(k + 2));
+    }
+    document.getElementById('ev-sub').textContent = sub.join(' · ');
+    const markets = document.getElementById('ev-markets');
+    toc.push(['ev-markets', 'Target markets']);
+    withToc('ev-body', 'creator-events', toc, `<div class="md">${html}</div>`);
+    document.querySelector('#ev-body .md').appendChild(markets);
+  }
+  fetch('creator-charity-events-plan.md', { cache: 'no-cache' })
+    .then(r => r.ok ? r.text() : Promise.reject(r.status))
+    .then(renderEvents)
+    .catch(() => {
+      document.getElementById('ev-body').innerHTML = '<div class="placeholder"><p class="placeholder-title">Event plan couldn’t load</p><p class="placeholder-note">Open the site through its web address (GitHub Pages or localhost:4324), not by double-clicking the file.</p></div>';
+    });
+
   fetch('strategy-content.md', { cache: 'no-cache' })
     .then(r => r.ok ? r.text() : Promise.reject(r.status))
     .then(renderStrategy)
