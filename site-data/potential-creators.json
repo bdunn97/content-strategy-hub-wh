@@ -2,6 +2,7 @@
     "title":  "Wilder Home Potential Creators",
     "stages":  [
                    "Expressed Interest",
+                   "Followed up",
                    "Not Interested",
                    "No response yet"
                ],
@@ -23,7 +24,7 @@
                      "Followes - IG":  "55.3K",
                      "Followers - TT":  "89.1K",
                      "Niche":  "MT Lifestyle, fashion",
-                     "_stage":  "No response yet"
+                     "_stage":  "Followed up"
                  },
                  {
                      "Name":  "Georgia Ordway",
@@ -32,7 +33,7 @@
                      "Followes - IG":  "57.3K",
                      "Followers - TT":  "40.9K",
                      "Niche":  "MT lifestyle, pets, outdoors, horses",
-                     "_stage":  "No response yet"
+                     "_stage":  "Followed up"
                  },
                  {
                      "Name":  "Lily Chugg",
@@ -41,7 +42,7 @@
                      "Followes - IG":  "35.3K",
                      "Followers - TT":  "28.7K",
                      "Niche":  "Golden retreivers, farm, MT",
-                     "_stage":  "No response yet"
+                     "_stage":  "Followed up"
                  },
                  {
                      "Name":  "Bryce LaDuc",
@@ -69,24 +70,6 @@
                      "Followers - TT":  "143K",
                      "Niche":  "Outdoor adventures, dogs, travel",
                      "_stage":  "Expressed Interest"
-                 },
-                 {
-                     "Name":  "Brianna Madia",
-                     "URL - IG":  "https://www.instagram.com/briannamadia/",
-                     "URL - TT":  "`",
-                     "Followes - IG":  "344K",
-                     "Followers - TT":  "",
-                     "Niche":  "Childfree living, outdoor adventures w dogs",
-                     "_stage":  "No response yet"
-                 },
-                 {
-                     "Name":  "Laurel Ysebaert",
-                     "URL - IG":  "https://www.instagram.com/laurelysebaert/",
-                     "URL - TT":  "https://www.tiktok.com/@laurelysebaert",
-                     "Followes - IG":  "852K",
-                     "Followers - TT":  "557K",
-                     "Niche":  "Family, farm, animals, western fashion",
-                     "_stage":  "No response yet"
                  },
                  {
                      "Name":  "Halle Cooley",
@@ -140,7 +123,7 @@
                      "Followes - IG":  "130K",
                      "Followers - TT":  "",
                      "Niche":  "Outdoor adventures, camping, offroading",
-                     "_stage":  "No response yet"
+                     "_stage":  "Expressed Interest"
                  },
                  {
                      "Name":  "Carson Pottenger",
@@ -158,6 +141,24 @@
                      "Followes - IG":  "202K",
                      "Followers - TT":  "44K",
                      "Niche":  "Vintage motorcycle, car camping, overlanding",
+                     "_stage":  "No response yet"
+                 },
+                 {
+                     "Name":  "Brianna Madia",
+                     "URL - IG":  "https://www.instagram.com/briannamadia/",
+                     "URL - TT":  "`",
+                     "Followes - IG":  "344K",
+                     "Followers - TT":  "",
+                     "Niche":  "Childfree living, outdoor adventures w dogs",
+                     "_stage":  "No response yet"
+                 },
+                 {
+                     "Name":  "Laurel Ysebaert",
+                     "URL - IG":  "https://www.instagram.com/laurelysebaert/",
+                     "URL - TT":  "https://www.tiktok.com/@laurelysebaert",
+                     "Followes - IG":  "852K",
+                     "Followers - TT":  "557K",
+                     "Niche":  "Family, farm, animals, western fashion",
                      "_stage":  "No response yet"
                  }
              ]

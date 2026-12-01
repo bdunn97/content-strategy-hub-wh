@@ -692,7 +692,7 @@
       return;
     }
     const hasStage = rows.some(r => r._stage);
-    const stageTone = s => /not/i.test(s) ? 'no' : /interest|yes|signed|confirm/i.test(s) ? 'yes' : 'wait';
+    const stageTone = s => /not/i.test(s) ? 'no' : /interest|yes|signed|confirm/i.test(s) ? 'yes' : /follow/i.test(s) ? 'mid' : 'wait';
     const body = rows.map(r => `<tr>
         <td class="ct-name">${esc(get(r, 'name'))}${hasStage && r._stage ? `<span class="ct-stage ct-stage-${stageTone(r._stage)}">${esc(r._stage)}</span>` : ''}</td>
         <td class="ct-social">${socialCell(get(r, 'igUrl'), get(r, 'igF'))}</td>
