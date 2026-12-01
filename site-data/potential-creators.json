@@ -4,7 +4,8 @@
                    "Expressed Interest",
                    "Followed up",
                    "Not Interested",
-                   "No response yet"
+                   "No response yet",
+                   "Not contacted yet"
                ],
     "source":  "Wilder Home Potential Influencers.xlsx",
     "updated":  "2026-11-24T14:24:34",
@@ -99,15 +100,6 @@
                      "_stage":  "Expressed Interest"
                  },
                  {
-                     "Name":  "Nathan Eddy",
-                     "URL - IG":  "https://www.instagram.com/roamwithauss/",
-                     "URL - TT":  "`",
-                     "Followes - IG":  "25.4K",
-                     "Followers - TT":  "",
-                     "Niche":  "Outdoor adventures, dogs, travel",
-                     "_stage":  "No response yet"
-                 },
-                 {
                      "Name":  "Blake Swingle",
                      "URL - IG":  "https://www.instagram.com/blakejswingle",
                      "URL - TT":  "`",
@@ -132,7 +124,7 @@
                      "Followes - IG":  "70.2K",
                      "Followers - TT":  "",
                      "Niche":  "Religious, yellow lab, country lifestyle",
-                     "_stage":  "No response yet"
+                     "_stage":  "Not contacted yet"
                  },
                  {
                      "Name":  "Alex Ford Hamilton",
@@ -141,24 +133,15 @@
                      "Followes - IG":  "202K",
                      "Followers - TT":  "44K",
                      "Niche":  "Vintage motorcycle, car camping, overlanding",
-                     "_stage":  "No response yet"
+                     "_stage":  "Not contacted yet"
                  },
                  {
-                     "Name":  "Brianna Madia",
-                     "URL - IG":  "https://www.instagram.com/briannamadia/",
+                     "Name":  "Nathan Eddy",
+                     "URL - IG":  "https://www.instagram.com/roamwithauss/",
                      "URL - TT":  "`",
-                     "Followes - IG":  "344K",
+                     "Followes - IG":  "25.4K",
                      "Followers - TT":  "",
-                     "Niche":  "Childfree living, outdoor adventures w dogs",
-                     "_stage":  "No response yet"
-                 },
-                 {
-                     "Name":  "Laurel Ysebaert",
-                     "URL - IG":  "https://www.instagram.com/laurelysebaert/",
-                     "URL - TT":  "https://www.tiktok.com/@laurelysebaert",
-                     "Followes - IG":  "852K",
-                     "Followers - TT":  "557K",
-                     "Niche":  "Family, farm, animals, western fashion",
+                     "Niche":  "Outdoor adventures, dogs, travel",
                      "_stage":  "No response yet"
                  }
              ]

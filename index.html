@@ -125,6 +125,7 @@
   .ct-stage-yes{background:#e6f2e8;color:#256b37}
   .ct-stage-no{background:#fbe9e9;color:#b3261e}
   .ct-stage-wait{background:#f2f2f2;color:var(--text-2)}
+  .ct-stage-new{background:transparent;color:var(--text-2);box-shadow:inset 0 0 0 1px #c8c8c8}
   .ct-chips{display:flex;flex-wrap:wrap;gap:4px;min-width:160px}
   .ct-chip{background:#f2f2f2;color:var(--ink);font-size:11.5px;padding:2px 8px;white-space:nowrap}
   .ct-notes{white-space:pre-line;color:var(--text-2);min-width:220px;max-width:360px}
@@ -692,7 +693,7 @@
       return;
     }
     const hasStage = rows.some(r => r._stage);
-    const stageTone = s => /not/i.test(s) ? 'no' : /interest|yes|signed|confirm/i.test(s) ? 'yes' : /follow/i.test(s) ? 'mid' : 'wait';
+    const stageTone = s => /contact/i.test(s) ? 'new' : /not/i.test(s) ? 'no' : /interest|yes|signed|confirm/i.test(s) ? 'yes' : /follow/i.test(s) ? 'mid' : 'wait';
     const body = rows.map(r => `<tr>
         <td class="ct-name">${esc(get(r, 'name'))}${hasStage && r._stage ? `<span class="ct-stage ct-stage-${stageTone(r._stage)}">${esc(r._stage)}</span>` : ''}</td>
         <td class="ct-social">${socialCell(get(r, 'igUrl'), get(r, 'igF'))}</td>
