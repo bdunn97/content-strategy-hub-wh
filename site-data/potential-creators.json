@@ -5,10 +5,12 @@
                    "Followed up",
                    "Not Interested",
                    "No response yet",
+                   "Agree to collab",
+                   "Contract Signed",
                    "Not contacted yet"
                ],
     "source":  "Wilder Home Potential Influencers.xlsx",
-    "updated":  "2026-11-24T14:24:34",
+    "updated":  "2026-12-07T14:34:28",
     "columns":  [
                     "Name",
                     "URL - IG",
@@ -43,7 +45,7 @@
                      "Followes - IG":  "35.3K",
                      "Followers - TT":  "28.7K",
                      "Niche":  "Golden retreivers, farm, MT",
-                     "_stage":  "Followed up"
+                     "_stage":  "Expressed Interest"
                  },
                  {
                      "Name":  "Bryce LaDuc",
@@ -52,7 +54,7 @@
                      "Followes - IG":  "110K",
                      "Followers - TT":  "",
                      "Niche":  "Boarder collies, outdoor dog adventures \u0026 travel",
-                     "_stage":  "Expressed Interest"
+                     "_stage":  "Agree to collab"
                  },
                  {
                      "Name":  "Carmany Chambers",
@@ -134,6 +136,15 @@
                      "Followers - TT":  "44K",
                      "Niche":  "Vintage motorcycle, car camping, overlanding",
                      "_stage":  "Not contacted yet"
+                 },
+                 {
+                     "Name":  "Teddy \u0026 Tucker",
+                     "URL - IG":  "https://www.instagram.com/teddy.thegoldenboyy",
+                     "URL - TT":  "https://www.tiktok.com/@teddy.thegoldenboyy",
+                     "Followes - IG":  "18.4K",
+                     "Followers - TT":  "63.2K",
+                     "Niche":  "Goldens",
+                     "_stage":  "No response yet"
                  },
                  {
                      "Name":  "Nathan Eddy",

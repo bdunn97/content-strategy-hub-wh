@@ -12,19 +12,22 @@ window.COMPETITOR_ADS = [
                        "Cozey 06.mp4",
                        "Cozey 07 Music Only.mp4",
                        "Cozey 08.mp4",
-                       "Cozey 09.mp4"
+                       "Cozey 09.mp4",
+                       "Cozey 10.mp4"
                    ]
     },
     {
         "brand":  "Joybird",
         "videos":  [
-                       "JoyBird 01 Music Only.mp4"
+                       "JoyBird 01 Music Only.mp4",
+                       "Joybird 02.mp4"
                    ]
     },
     {
         "brand":  "Rove Concepts",
         "videos":  [
                        "Rove Concepts 01.mp4",
+                       "Rove Concepts 02.mp4",
                        "Rove Lab 01.mp4",
                        "Rove Lab 02.mp4",
                        "Rove Lab 03 Sound Music Only.mp4"
@@ -33,7 +36,12 @@ window.COMPETITOR_ADS = [
     {
         "brand":  "Sundays",
         "videos":  [
-                       "Sundays 01.mp4"
+                       "Sundays 01.mp4",
+                       "Sundays 02.mp4",
+                       "Sundays 03.mp4",
+                       "Sundays 04.mp4",
+                       "Sundays 05.mp4",
+                       "Sundays 06.mp4"
                    ]
     }
 ];
