@@ -1405,6 +1405,634 @@
           "text": "—"
         }
       ]
+    },
+    {
+      "id": "cozey-10",
+      "brand": "Cozey",
+      "title": "Cozey 10",
+      "duration": "~29s",
+      "audio": "Spoken (captioned)",
+      "product": "Cozey showroom tour (sofas, bed; not named)",
+      "structure": "Storefront hook → walk into showroom → sit-test sofas (split screen) → fabric wall → mini planning model → bedroom → loop back to storefront",
+      "takeaway": "A 'come with me' showroom visit turns shopping into an experience: the three-way split screen sit-test and the hands-on miniature sofa model show choice and customization without a single spec. Ending on the opening storefront makes it loop.",
+      "shots": [
+        {
+          "n": 1,
+          "time": "0s",
+          "shot": "Wide",
+          "action": "Street-side view of the Cozey storefront window with the big logo on the glass.",
+          "text": "my first apartment ever"
+        },
+        {
+          "n": 2,
+          "time": "1.5s",
+          "shot": "Medium",
+          "action": "Creator, seen from behind, walks into the bright showroom.",
+          "text": "so come with me to the downtown"
+        },
+        {
+          "n": 3,
+          "time": "3–4.5s",
+          "shot": "Wide",
+          "action": "Showroom vignette: green velvet sectional, round coffee table, bed and lit shelving alcove.",
+          "text": "I love being"
+        },
+        {
+          "n": 4,
+          "time": "6–9s",
+          "shot": "Split screen (3 panels)",
+          "action": "Three stacked panels of the creator on three different sectionals: standing arms out, then sitting down in each.",
+          "text": "I was able to / and get a sense of what I really wanted in the space"
+        },
+        {
+          "n": 5,
+          "time": "10.5s",
+          "shot": "Close-up",
+          "action": "Hands press into a cream boucle-style cushion.",
+          "text": "so"
+        },
+        {
+          "n": 6,
+          "time": "12–13.5s",
+          "shot": "Medium",
+          "action": "Creator browses a wall of hanging fabric swatches, pulling one down.",
+          "text": "so cozy the fabric options are laid out / so you can compare textures"
+        },
+        {
+          "n": 7,
+          "time": "15s",
+          "shot": "Overhead",
+          "action": "Miniature grey sofa, chair and table models on a Cozey-branded grid planning board.",
+          "text": "but honestly the design"
+        },
+        {
+          "n": 8,
+          "time": "16.5s",
+          "shot": "Close-up",
+          "action": "Hand pulls mini sofa modules from a clear bin and places them on the grid.",
+          "text": "you get to sit"
+        },
+        {
+          "n": 9,
+          "time": "18s",
+          "shot": "Medium",
+          "action": "Creator leans over the table arranging the mini modules.",
+          "text": "play with"
+        },
+        {
+          "n": 10,
+          "time": "19.5–21s",
+          "shot": "Close-up",
+          "action": "Hands push mini sofa modules together into a sectional layout.",
+          "text": "and really see your vision come"
+        },
+        {
+          "n": 11,
+          "time": "22.5s",
+          "shot": "Wide",
+          "action": "Bedroom vignette: white upholstered bed with navy bedding on a blue rug.",
+          "text": "I also got to check out their new bedroom"
+        },
+        {
+          "n": 12,
+          "time": "24s",
+          "shot": "Medium",
+          "action": "Creator lounges across the bed, looking up.",
+          "text": "it was the perfect addition to any space"
+        },
+        {
+          "n": 13,
+          "time": "25.5–27s",
+          "shot": "Medium",
+          "action": "Creator sits back in a cream sofa nook, arm along the back, talking.",
+          "text": "my first apartment"
+        },
+        {
+          "n": 14,
+          "time": "28.5–29s",
+          "shot": "Wide",
+          "action": "Back to the storefront window and logo (loops to the opening frame).",
+          "text": "—"
+        }
+      ]
+    },
+    {
+      "id": "joybird-02",
+      "brand": "Joybird",
+      "title": "Joybird 02",
+      "duration": "~18s",
+      "audio": "Music / text only",
+      "product": "Grey sectional (not named)",
+      "structure": "One locked-off room shot → creator flops on, leaves, comes back → loop",
+      "takeaway": "One static wide shot of a styled loft and a single serif line ('Sundays spent here') sells a mood, not features. The creator dropping onto the sofa, wandering off and flopping back loops seamlessly.",
+      "shots": [
+        {
+          "n": 1,
+          "time": "0–1.5s",
+          "shot": "Wide",
+          "action": "Sunlit industrial loft; creator lounges on a large light grey sectional, then starts to get up.",
+          "text": "Sundays spent here"
+        },
+        {
+          "n": 2,
+          "time": "3–4.5s",
+          "shot": "Wide",
+          "action": "Empty sectional with pillows, round coffee table and rust pouf; camera drifts slightly right.",
+          "text": "Sundays spent here"
+        },
+        {
+          "n": 3,
+          "time": "6–9s",
+          "shot": "Wide",
+          "action": "Creator walks into frame, crosses to the sofa and drops back into the corner.",
+          "text": "Sundays spent here"
+        },
+        {
+          "n": 4,
+          "time": "10.5–15s",
+          "shot": "Wide",
+          "action": "Empty room again; slow drift across the sectional and big windows.",
+          "text": "Sundays spent here"
+        },
+        {
+          "n": 5,
+          "time": "16.5–17.8s",
+          "shot": "Wide",
+          "action": "Creator lands on the sofa and settles in (loops to the opening frame).",
+          "text": "Sundays spent here"
+        }
+      ]
+    },
+    {
+      "id": "rove-concepts-02",
+      "brand": "Rove Concepts",
+      "title": "Rove Concepts 02",
+      "duration": "~36s",
+      "audio": "Spoken (captioned)",
+      "product": "Belia Sectional Sofa (with Orb Side Table and Nino Floor Lamp)",
+      "structure": "Creator lounging hook → rearranging modules ('works like a puzzle') → one piece moved to the bedroom → styling add-ons named → delivery / 30-day return → arms-out wide end frame",
+      "takeaway": "The creator physically rebuilds the sofa on camera, so 'modular' is proven, not claimed: each beat is a new layout with him using it (lounging, laptop, coffee). Supporting pieces and the return policy are slipped into the captions without a hard sell.",
+      "shots": [
+        {
+          "n": 1,
+          "time": "0s",
+          "shot": "Wide",
+          "action": "Creator sprawls across a cream modular sectional on a green rug in an empty white apartment.",
+          "text": "is not only beautiful"
+        },
+        {
+          "n": 2,
+          "time": "1.5–4.5s",
+          "shot": "Wide",
+          "action": "Creator pushes modules apart, lounges on the chaise, then slides pieces into a straight sofa.",
+          "text": "but so versatile and / actually works like a puzzle / Belia Sectional Sofa"
+        },
+        {
+          "n": 3,
+          "time": "6s",
+          "shot": "Wide",
+          "action": "Creator unwraps a module from plastic, wearing gloves.",
+          "text": "and it's truly a"
+        },
+        {
+          "n": 4,
+          "time": "7.5s",
+          "shot": "Medium",
+          "action": "Creator tips a module up to show its black underside with connector clips.",
+          "text": "statement piece in itself"
+        },
+        {
+          "n": 5,
+          "time": "9–10.5s",
+          "shot": "Wide",
+          "action": "Creator presses into the ottoman module, then drags it out from the sofa.",
+          "text": "so durable and soft / If I'm hosting,"
+        },
+        {
+          "n": 6,
+          "time": "12s",
+          "shot": "Medium",
+          "action": "Creator carries a single armchair module against a wall.",
+          "text": "everything stays together"
+        },
+        {
+          "n": 7,
+          "time": "13.5–15s",
+          "shot": "Medium",
+          "action": "Creator sits in the single module as a chair with a tablet, then a laptop, beside a dark wood side table.",
+          "text": "I can just move one of the pieces / into my bedroom"
+        },
+        {
+          "n": 8,
+          "time": "16.5s",
+          "shot": "Wide",
+          "action": "Creator carries in the wooden side table past the sectional.",
+          "text": "To complete the look,"
+        },
+        {
+          "n": 9,
+          "time": "18s",
+          "shot": "Close-up",
+          "action": "Dark wood side table in front of the sofa.",
+          "text": "Orb Side Table"
+        },
+        {
+          "n": 10,
+          "time": "19.5–22.5s",
+          "shot": "Wide / Close-up",
+          "action": "Creator sets down the globe floor lamp; styled L-shape layout; side table with candle and book by the sofa arm.",
+          "text": "and Nino Floor Lamp, / both subtle but sculptural pieces / without stealing attention"
+        },
+        {
+          "n": 11,
+          "time": "24–25.5s",
+          "shot": "Medium",
+          "action": "Creator lounges on the chaise with a mug and laptop, sipping.",
+          "text": "Rove Concepts / and fast delivery"
+        },
+        {
+          "n": 12,
+          "time": "27–28.5s",
+          "shot": "Wide",
+          "action": "Creator reclines across the chaise layout by the windows.",
+          "text": "plus their 30 day return / is unmatched"
+        },
+        {
+          "n": 13,
+          "time": "30–33s",
+          "shot": "Wide / Medium",
+          "action": "New layouts: chaise plus loveseat; creator in the single chair with laptop; corner layout with coffee table.",
+          "text": "actually makes hosting flexible / without one fixed layout / truly making it designed / Belia Collection available as a preset or custom modular configuration"
+        },
+        {
+          "n": 14,
+          "time": "34.5–36s",
+          "shot": "Wide",
+          "action": "Creator sits arms outstretched at the centre of the full sectional (end frame).",
+          "text": "You'll never guess"
+        }
+      ]
+    },
+    {
+      "id": "sundays-03",
+      "brand": "Sundays",
+      "title": "Sundays 03",
+      "duration": "~15s",
+      "audio": "Spoken (captioned)",
+      "product": "Not named (solid wood side table / stool)",
+      "structure": "Founder intro → product on a plinth in colorways → founder carries it into styled rooms → showroom CTA → brand end card",
+      "takeaway": "A co-founder introducing the piece himself gives instant credibility in a few seconds. Cutting between colorways on a pink plinth and the same piece used in bedroom, dining and living sets shows versatility with only three short claims.",
+      "shots": [
+        {
+          "n": 1,
+          "time": "0s",
+          "shot": "Medium",
+          "action": "Founder stands in a showroom beside a wood side table on a pink round plinth.",
+          "text": "Hi I'm Noah,"
+        },
+        {
+          "n": 2,
+          "time": "1.5–3s",
+          "shot": "Close-up",
+          "action": "Table on the plinth: yellow version, then natural wood.",
+          "text": "co-founder and head of product / at Sundays."
+        },
+        {
+          "n": 3,
+          "time": "4.5s",
+          "shot": "Medium",
+          "action": "Founder sets the table down on a rust rug.",
+          "text": "but it makes a big statement."
+        },
+        {
+          "n": 4,
+          "time": "6–9s",
+          "shot": "Medium",
+          "action": "Founder places the table in styled sets: beside an armchair, at a dining table, next to a bed.",
+          "text": "Simple design / solid wood / built to last."
+        },
+        {
+          "n": 5,
+          "time": "10.5–12s",
+          "shot": "Close-up",
+          "action": "Table on the plinth: light-blue version, then natural wood.",
+          "text": "Visit our showroom to / to see it in person."
+        },
+        {
+          "n": 6,
+          "time": "13.5–15s",
+          "shot": "Text card",
+          "action": "Yellow end card with the logo.",
+          "text": "sundays / Shop Now"
+        }
+      ]
+    },
+    {
+      "id": "sundays-02",
+      "brand": "Sundays",
+      "title": "Sundays 02",
+      "duration": "~36s",
+      "audio": "Spoken (captioned)",
+      "product": "Not named (white modular sectional)",
+      "structure": "Founder-style talking head (question → 'durable.') → coffee-spill test → frame build proof → cushion fill and sit test → free shipping & assembly walk-and-talk → loops to 'Number one'",
+      "takeaway": "Answers one buyer question with a run of proofs: a coffee spill wiped clean, hands pressing the frame ('No MDF, no creaking'), a flop onto the cushions. The yellow 'Free Shipping & Assembly' sticker turns the delivery promise into a badge, and the last line ('Number one') loops back to the opening.",
+      "shots": [
+        {
+          "n": 1,
+          "time": "0–4.5s",
+          "shot": "Medium",
+          "action": "Man in a white tee seated on a cream sofa, hand on chin, talking to camera; wood shelves behind.",
+          "text": "is will / look good / And the answer is / durable."
+        },
+        {
+          "n": 2,
+          "time": "6–9s",
+          "shot": "Close-up",
+          "action": "Hand pours coffee from a mug onto white sofa fabric; the liquid beads, then a striped towel wipes it up.",
+          "text": "First up, / performance fabrics / moisture-repellent"
+        },
+        {
+          "n": 3,
+          "time": "10.5s",
+          "shot": "Close-up",
+          "action": "Towel finishes wiping the cushion clean.",
+          "text": "instead of"
+        },
+        {
+          "n": 4,
+          "time": "12s",
+          "shot": "Wide",
+          "action": "Showroom: white modular sectional, round wood coffee table, armchair in the foreground.",
+          "text": "Our frames are"
+        },
+        {
+          "n": 5,
+          "time": "13.5–15s",
+          "shot": "Close-up",
+          "action": "Hands grip and push on the sofa arm to show the frame is solid.",
+          "text": "No MDF, / no creaking,"
+        },
+        {
+          "n": 6,
+          "time": "16.5–18s",
+          "shot": "Medium / Close-up",
+          "action": "He presses down on the back cushions; close on the cushion squishing.",
+          "text": "We use a / feather-fiber blend"
+        },
+        {
+          "n": 7,
+          "time": "19.5–21s",
+          "shot": "Wide",
+          "action": "He drops onto the sectional and leans back, relaxed.",
+          "text": "When you / it feels plush,"
+        },
+        {
+          "n": 8,
+          "time": "22.5–25.5s",
+          "shot": "Close-up (selfie)",
+          "action": "Selfie on the sofa, then lying back on the pillows with eyes closed.",
+          "text": "not stiff or hard. / our sofas are"
+        },
+        {
+          "n": 9,
+          "time": "27–34.5s",
+          "shot": "Medium (selfie walk)",
+          "action": "Walk-and-talk selfie through the showroom, finger raised; yellow circle sticker top right.",
+          "text": "free shipping / every large item. / No extra fees, / We bring it inside / to you and / packaging with us. (sticker: 'Free Shipping & Assembly')"
+        },
+        {
+          "n": 10,
+          "time": "36s",
+          "shot": "Medium",
+          "action": "Back to the opening seated shot; the end runs into the start.",
+          "text": "Number one"
+        }
+      ]
+    },
+    {
+      "id": "sundays-06",
+      "brand": "Sundays",
+      "title": "Sundays 06",
+      "duration": "~16s",
+      "audio": "Music only",
+      "product": "Not named (white cloud-style modular sectional)",
+      "structure": "Lamp switched on → creator reading on the sectional → stretched out with a game → empty sunlit room tour → close on cushions → wide end frame",
+      "takeaway": "A slow, sunlit day-in-the-life with no selling: one text label ('Stayathomeaholic') names a mood the sofa belongs to. Lingering on soft cushions and golden light sells comfort without a single claim.",
+      "shots": [
+        {
+          "n": 1,
+          "time": "0s",
+          "shot": "Close-up",
+          "action": "Hand switches on a pink mushroom lamp on a wood side table with an iced coffee and books.",
+          "text": "Stayathomeaholic"
+        },
+        {
+          "n": 2,
+          "time": "1.5–3s",
+          "shot": "Wide",
+          "action": "Man reading a magazine on a white sectional in a sunny room with a beamed ceiling.",
+          "text": "Stayathomeaholic"
+        },
+        {
+          "n": 3,
+          "time": "4.5s",
+          "shot": "Wide",
+          "action": "He lies across the sectional holding a handheld game, TV on a stand behind.",
+          "text": "Stayathomeaholic"
+        },
+        {
+          "n": 4,
+          "time": "6–7.5s",
+          "shot": "Wide",
+          "action": "Empty living room with the sectional and ottoman; camera moves toward the windows.",
+          "text": "Stayathomeaholic"
+        },
+        {
+          "n": 5,
+          "time": "9–10.5s",
+          "shot": "Close-up",
+          "action": "Soft, puffy seat and back cushions in warm light; book and game resting on the seat.",
+          "text": "Stayathomeaholic"
+        },
+        {
+          "n": 6,
+          "time": "12s",
+          "shot": "Wide",
+          "action": "He lounges on the sectional with the game, coffee table and lamp in front.",
+          "text": "Stayathomeaholic"
+        },
+        {
+          "n": 7,
+          "time": "13.5–16s",
+          "shot": "Wide",
+          "action": "Empty room from behind the sofa back cushions; held end frame.",
+          "text": "Stayathomeaholic"
+        }
+      ]
+    },
+    {
+      "id": "sundays-04",
+      "brand": "Sundays",
+      "title": "Sundays 04",
+      "duration": "~25s",
+      "audio": "Spoken (captioned)",
+      "product": "Movie Night sofa",
+      "structure": "Pet hook (dog runs to couch) → stain-resistant pour test → removable, washable covers → dog lounging, looks and function → loop back to the opening shot",
+      "takeaway": "The dog is the proof: every feature (stain resistant, washable covers, paw prints) is shown on the couch while the dog lounges on it. A liquid-beading pour test makes 'stain resistant' visible in one second.",
+      "shots": [
+        {
+          "n": 1,
+          "time": "0s",
+          "shot": "Wide",
+          "action": "Dog trots across the rug toward a light-gray sectional where the creator sits.",
+          "text": "A pet-friendly couch that you need in your life (title box) / Sundays Furniture"
+        },
+        {
+          "n": 2,
+          "time": "1.5s",
+          "shot": "Medium",
+          "action": "Creator sits on the sectional petting the dog beside her.",
+          "text": "in your life"
+        },
+        {
+          "n": 3,
+          "time": "3–4.5s",
+          "shot": "Medium",
+          "action": "Creator hands the dog a knotted rope toy; dog lies on the cushions chewing it.",
+          "text": "The Movie Night is / stain resistant and"
+        },
+        {
+          "n": 4,
+          "time": "6s",
+          "shot": "Close-up",
+          "action": "Liquid poured from a glass onto the seat fabric; it beads up on the surface.",
+          "text": "with fully removable"
+        },
+        {
+          "n": 5,
+          "time": "7.5–9s",
+          "shot": "Close-up",
+          "action": "Hands unzip a back cushion cover to show the white insert.",
+          "text": "And not only are all the / cushions washable,"
+        },
+        {
+          "n": 6,
+          "time": "10.5s",
+          "shot": "Medium",
+          "action": "Over the dog's shoulder as it sits on the couch next to the creator.",
+          "text": "you don't have to worry"
+        },
+        {
+          "n": 7,
+          "time": "12–13.5s",
+          "shot": "Wide",
+          "action": "Dog lounging on the sectional in the bright living room; then creator reads under a blanket with the dog beside her.",
+          "text": "or muddy paw prints. / Having a pet-friendly couch"
+        },
+        {
+          "n": 8,
+          "time": "15s",
+          "shot": "Medium",
+          "action": "Dog lying on the chaise with its toy, laptop on the cushion behind.",
+          "text": "is a non-negotiable"
+        },
+        {
+          "n": 9,
+          "time": "16.5s",
+          "shot": "Wide",
+          "action": "Full room: sectional, coffee table, shelving, dog curled up in the corner seat.",
+          "text": "sacrifice looks for function"
+        },
+        {
+          "n": 10,
+          "time": "18–21s",
+          "shot": "Medium / Close-up",
+          "action": "Dog lies on the sectional with its toy, looks at camera, then chews the toy.",
+          "text": "because this looks / and Luna can have / on the couch too."
+        },
+        {
+          "n": 11,
+          "time": "22.5–24.5s",
+          "shot": "Wide",
+          "action": "Dog trots in from the patio door across the floor toward the couch (same as the opening shot, loop).",
+          "text": "A pet-friendly couch that you need in your life (title box) / If you're a pet owner, / you need the"
+        }
+      ]
+    },
+    {
+      "id": "sundays-05",
+      "brand": "Sundays",
+      "title": "Sundays 05",
+      "duration": "~21s",
+      "audio": "Spoken or music (captions)",
+      "product": "Movie Night sofa",
+      "structure": "Lifestyle hook (mom and kids on the sofa) → why we chose it → kids put it to the test → feature line (cozy, durable, easy to clean) → fabric detail close-ups → loop back to the opening line",
+      "takeaway": "Real family chaos (kids jumping, cuddling, playing) sells durability better than any claim. The detail close-ups at the end let the 'calm and elevated' look land after the mess.",
+      "shots": [
+        {
+          "n": 1,
+          "time": "0–1.5s",
+          "shot": "Wide",
+          "action": "Mom cuddles two little boys on the corner of a white sectional under a framed abstract print.",
+          "text": "If your home is meant to be lived in, your furniture should be too"
+        },
+        {
+          "n": 2,
+          "time": "3–4.5s",
+          "shot": "Wide",
+          "action": "Mom lifts the baby overhead while the older boy climbs and jumps on the cushions.",
+          "text": "That's exactly why we went with the Sunday's movie night sofa"
+        },
+        {
+          "n": 3,
+          "time": "6s",
+          "shot": "Close-up",
+          "action": "Both boys pile onto mom for a hug on the sofa.",
+          "text": "With two little boys, we have really put it to the test"
+        },
+        {
+          "n": 4,
+          "time": "7.5s",
+          "shot": "Wide",
+          "action": "Family sits on the sofa drinking from cups; toys and a basket on the jute rug.",
+          "text": "With two little boys, we have really put it to the test"
+        },
+        {
+          "n": 5,
+          "time": "9s",
+          "shot": "Close-up",
+          "action": "Blurred pan across the sofa arm and rug (transition).",
+          "text": "With two little boys, we have really put it to the test"
+        },
+        {
+          "n": 6,
+          "time": "10.5–12s",
+          "shot": "Close-up",
+          "action": "Baby lies laughing on the cushions as mom holds his feet; mom leans in over him.",
+          "text": "It's cozy, durable, easy to keep clean, and still gives our home a calm and"
+        },
+        {
+          "n": 7,
+          "time": "13.5–16.5s",
+          "shot": "Close-up",
+          "action": "Slow push in on the empty sofa corner: arm, seat and back cushions, stitching on the white fabric.",
+          "text": "It's cozy, durable, easy to keep clean, and still gives our home a calm and / elevated feel"
+        },
+        {
+          "n": 8,
+          "time": "18s",
+          "shot": "Wide",
+          "action": "Mom stands holding the baby while the older boy watches, sofa behind.",
+          "text": "—"
+        },
+        {
+          "n": 9,
+          "time": "19.5–21s",
+          "shot": "Wide",
+          "action": "Mom seated on the sofa arm holding the baby (loop back to the opening line).",
+          "text": "If your home is meant to be lived in, your furniture should be too"
+        }
+      ]
     }
   ]
 }
